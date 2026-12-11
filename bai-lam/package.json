@@ -1,0 +1,14 @@
+{
+  "name": "wikipedia-table-plotter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local web page: list the tables of a Wikipedia article and draw a chart of the chosen one as an SVG image.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/main.ts",
+    "test": "node --test \"test/**/*.test.ts\""
+  }
+}

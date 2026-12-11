@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" font-family="Arial, sans-serif" font-size="12" fill="#333">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold">List of countries and territories by total population</text>
+<line x1="80" x2="860" y1="430" y2="430" stroke="#e5e5e5"/><text x="72" y="434" text-anchor="end">0</text>
+<line x1="80" x2="860" y1="306.6666666666667" y2="306.6666666666667" stroke="#e5e5e5"/><text x="72" y="310.6666666666667" text-anchor="end">500M</text>
+<line x1="80" x2="860" y1="183.33333333333334" y2="183.33333333333334" stroke="#e5e5e5"/><text x="72" y="187.33333333333334" text-anchor="end">1B</text>
+<line x1="80" x2="860" y1="60" y2="60" stroke="#e5e5e5"/><text x="72" y="64" text-anchor="end">1.5B</text>
+<text transform="translate(80 446) rotate(-30)" text-anchor="end">India</text>
+<text transform="translate(158.65546218487395 446) rotate(-30)" text-anchor="end">Italy</text>
+<text transform="translate(237.3109243697479 446) rotate(-30)" text-anchor="end">Madagascar</text>
+<text transform="translate(315.96638655462186 446) rotate(-30)" text-anchor="end">Cambodia</text>
+<text transform="translate(394.6218487394958 446) rotate(-30)" text-anchor="end">Cuba</text>
+<text transform="translate(473.2773109243698 446) rotate(-30)" text-anchor="end">Ireland</text>
+<text transform="translate(551.9327731092437 446) rotate(-30)" text-anchor="end">Moldova</text>
+<text transform="translate(630.5882352941177 446) rotate(-30)" text-anchor="end">Montenegro</text>
+<text transform="translate(709.2436974789916 446) rotate(-30)" text-anchor="end">Aruba (Netherla…</text>
+<text transform="translate(787.8991596638656 446) rotate(-30)" text-anchor="end">British Virgin…</text>
+<text transform="translate(860 446) rotate(-30)" text-anchor="end">Pitcairn Island…</text>
+<line x1="80" x2="80" y1="60" y2="430" stroke="#333"/>
+<line x1="80" x2="860" y1="430" y2="430" stroke="#333"/>
+<text x="470" y="528" text-anchor="middle">Location</text>
+<text transform="translate(20 245) rotate(-90)" text-anchor="middle">Population</text>
+<polyline points="80,77.41368 83.27731092436974,83.46046666666666 86.5546218487395,345.69306860666666 89.83193277310924,358.43581532666667 93.10924369747899,370.43014035333334 96.38655462184875,374.796 99.66386554621849,377.16105208666664 102.94117647058823,388.10886862 106.21848739495798,393.9796798333333 109.49579831932773,397.62945998 112.77310924369748,399.8006 116.05042016806723,401.27513337333335 119.32773109243698,401.6704813333333 122.60504201680672,402.45892716 125.88235294117646,403.20872032 129.15966386554624,404.766 132.43697478991595,408.5069466666667 135.71428571428572,408.76393189333334 138.99159663865547,409.4529658733333 142.2689075630252,412.67148142 145.54621848739495,412.7237503333333 148.8235294117647,412.8598733333333 152.10084033613447,412.95977432 155.37815126050418,414.3311462666667 158.65546218487395,415.45984606666667 161.9327731092437,416.6240029666667 165.21008403361344,416.82820448666666 168.4873949579832,416.85692931333335 171.76470588235293,417.32741934 175.0420168067227,417.39822328 178.31932773109244,417.68254164 181.5966386554622,418.308 184.87394957983193,418.53821696 188.15126050420167,418.62403106 191.42857142857144,418.6766638066667 194.70588235294116,419.18514666666664 197.98319327731093,419.68972627333335 201.26050420168067,420.36832748666666 204.53781512605042,420.4346233466667 207.81512605042016,420.81050856666667 211.0924369747899,420.82104 214.36974789915968,421.2925976 217.64705882352942,421.37678666 220.92436974789916,421.51728133333336 224.2016806722689,421.5199038933333 227.47899159663865,421.5744261066667 230.7563025210084,421.78770175333335 234.03361344537817,421.93782259333335 237.3109243697479,421.94411900666665 240.58823529411765,422.59160346666664 243.8655462184874,422.73755934 247.14285714285714,422.93701795333334 250.42016806722688,422.97 253.69747899159663,423.112783 256.9747899159664,423.211055 260.25210084033614,423.47011740666665 263.52941176470586,423.599 266.8067226890756,423.89824909333333 270.0840336134454,424.0975133333333 273.3613445378151,424.27634666666665 276.6386554621849,424.32587388 279.9159663865546,424.6280933333333 283.1932773109244,424.77026336666665 286.47058823529414,424.91039618 289.74789915966386,424.99120960666664 293.0252100840336,425.02943282666666 296.30252100840335,425.05887150666666 299.5798319327731,425.17148495333333 302.8571428571429,425.30314057333334 306.1344537815126,425.4829479933333 309.4117647058823,425.49985872 312.6890756302521,425.51246906 315.96638655462186,425.6053513933333 319.24369747899163,425.67811214 322.52100840336135,426.0099283866667 325.79831932773106,426.1058984933333 329.07563025210084,426.44352423333333 332.3529411764706,426.65717530666666 335.6302521008403,426.9579122933333 338.9075630252101,427.02422492666665 342.1848739495798,427.0417653933333 345.4621848739496,427.05063922666665 348.73949579831935,427.05554 352.01680672268907,427.0727987733333 355.29411764705884,427.18207235333335 358.57142857142856,427.19655119333333 361.8487394957983,427.3104317666667 365.12605042016804,427.3430290133333 368.4033613445378,427.35548666666665 371.6806722689076,427.3796234933333 374.9579831932773,427.4414907 378.2352941176471,427.4567926666667 381.5126050420168,427.46588233333335 384.78991596638656,427.4872712933333 388.06722689075633,427.48761046 391.34453781512605,427.65952109333335 394.6218487394958,427.6728003933333 397.89915966386553,427.71322733333335 401.1764705882353,427.7235639 404.453781512605,427.73658888666665 407.7310924369748,427.76616693333335 411.00840336134456,428.00311049333334 414.2857142857143,428.08956666666666 417.56302521008405,428.14016984 420.84033613445376,428.145486 424.11764705882354,428.173606 427.39495798319325,428.2590658866667 430.672268907563,428.30422882666664 433.9495798319328,428.3887686466667 437.2268907563025,428.40399094 440.5042016806723,428.41560894 443.781512605042,428.46857 447.05882352941177,428.4849289333333 450.33613445378154,428.49295448 453.61344537815125,428.5084042 456.890756302521,428.51260592 460.16806722689074,428.54529147333335 463.4453781512605,428.60287753333336 466.7226890756302,428.60717249333334 470,428.6292496533333 473.2773109243698,428.6370186666667 476.5546218487395,428.65459317333335 479.83193277310926,428.66725778 483.109243697479,428.674808 486.38655462184875,428.70534015333334 489.66386554621846,428.71306698666666 492.94117647058823,428.78454210666666 496.218487394958,428.84278405333333 499.4957983193277,428.99735426666666 502.7731092436975,429.027862 506.0504201680672,429.04416839333334 509.327731092437,429.0916083133333 512.6050420168067,429.1141904 515.8823529411765,429.14145175333334 519.1596638655462,429.16084 522.4369747899159,429.16858262 525.7142857142858,429.21440736666665 528.9915966386554,429.23437133333334 532.2689075630252,429.25447442 535.546218487395,429.2869177466667 538.8235294117646,429.31561396 542.1008403361345,429.37947719333334 545.3781512605042,429.39090698666666 548.655462184874,429.40239770666665 551.9327731092437,429.41648533333336 555.2100840336134,429.4238039333333 558.4873949579833,429.47244142 561.7647058823529,429.4779480066667 565.0420168067227,429.53373784 568.3193277310925,429.54894533333334 571.5966386554621,429.55129508 574.873949579832,429.57396942 578.1512605042017,429.6045292 581.4285714285714,429.6096939066667 584.7058823529412,429.6523351733333 587.9831932773109,429.66261821333336 591.2605042016806,429.66434956666666 594.5378151260504,429.69405538666666 597.8151260504202,429.69523124666665 601.09243697479,429.73685378 604.3697478991596,429.754172 607.6470588235294,429.76417581333334 610.9243697478992,429.76705096 614.2016806722689,429.77735299333335 617.4789915966387,429.80495622666666 620.7563025210084,429.8149198333333 624.0336134453781,429.82956344666667 627.3109243697479,429.8302933333333 630.5882352941177,429.84635084 633.8655462184873,429.84793 637.1428571428571,429.84933279333336 640.4201680672269,429.8548973466667 643.6974789915967,429.87293410666666 646.9747899159664,429.87882919333333 650.2521008403361,429.88253388 653.5294117647059,429.8868786666667 656.8067226890756,429.89665110666664 660.0840336134454,429.9017859666667 663.3613445378152,429.9018982 666.6386554621848,429.90928192 669.9159663865546,429.9153144 673.1932773109244,429.9310566666667 676.4705882352941,429.9347329866667 679.7478991596639,429.93544930666667 683.0252100840336,429.93975512 686.3025210084033,429.94829694 689.5798319327731,429.94929594 692.8571428571429,429.95458866666667 696.1344537815127,429.9610251866667 699.4117647058823,429.9620537866667 702.6890756302521,429.96952063333333 705.9663865546219,429.97021746666667 709.2436974789916,429.9727125 712.5210084033613,429.97304032 715.7983193277311,429.9731081533333 719.0756302521008,429.9737633 722.3529411764706,429.97421346666664 725.6302521008404,429.97528918 728.90756302521,429.97765767333334 732.1848739495798,429.97773315333336 735.4621848739496,429.9785039866667 738.7394957983194,429.9790395 742.0168067226891,429.9812984733333 745.2941176470588,429.98387046666664 748.5714285714286,429.98402068666667 751.8487394957983,429.9841997666667 755.1260504201681,429.9859535666667 758.4033613445379,429.9860584 761.6806722689075,429.9862813866667 764.9579831932773,429.98709958 768.2352941176471,429.98734106666666 771.5126050420168,429.9877382 774.7899159663865,429.98832551333334 778.0672268907563,429.9895292466667 781.344537815126,429.9895368933333 784.6218487394958,429.9898304266667 787.8991596638656,429.99026382 791.1764705882352,429.9904152733333 794.453781512605,429.99057832 797.7310924369748,429.99157608666667 801.0084033613446,429.99223098666664 804.2857142857143,429.9958725266667 807.563025210084,429.9960508666667 810.8403361344538,429.99629013333333 814.1176470588235,429.99711893333335 817.3949579831933,429.9971337333333 820.6722689075631,429.9973747266667 823.9495798319327,429.9973947066667 827.2268907563025,429.9985646466667 830.5042016806723,429.99860608666665 833.781512605042,429.99891812 837.0588235294117,429.99909670666665 840.3361344537815,429.9993566933333 843.6134453781513,429.99946029333336 846.890756302521,429.99958264 850.1680672268908,429.9995853533333 853.4453781512605,429.99978244 856.7226890756302,429.9998537266667 860,429.9999913666667" fill="none" stroke="#1f6feb" stroke-width="2"/>
+<circle cx="80" cy="77.41368" r="3.5" fill="#1f6feb"><title>India: 1429404000</title></circle>
+<circle cx="83.27731092436974" cy="83.46046666666666" r="3.5" fill="#1f6feb"><title>China: 1404890000</title></circle>
+<circle cx="86.5546218487395" cy="345.69306860666666" r="3.5" fill="#1f6feb"><title>United States: 341784857</title></circle>
+<circle cx="89.83193277310924" cy="358.43581532666667" r="3.5" fill="#1f6feb"><title>Indonesia: 290125073</title></circle>
+<circle cx="93.10924369747899" cy="370.43014035333334" r="3.5" fill="#1f6feb"><title>Pakistan: 241499431</title></circle>
+<circle cx="96.38655462184875" cy="374.796" r="3.5" fill="#1f6feb"><title>Nigeria: 223800000</title></circle>
+<circle cx="99.66386554621849" cy="377.16105208666664" r="3.5" fill="#1f6feb"><title>Brazil: 214211951</title></circle>
+<circle cx="102.94117647058823" cy="388.10886862" r="3.5" fill="#1f6feb"><title>Bangladesh: 169828911</title></circle>
+<circle cx="106.21848739495798" cy="393.9796798333333" r="3.5" fill="#1f6feb"><title>Russia: 146028325</title></circle>
+<circle cx="109.49579831932773" cy="397.62945998" r="3.5" fill="#1f6feb"><title>Mexico: 131231919</title></circle>
+<circle cx="112.77310924369748" cy="399.8006" r="3.5" fill="#1f6feb"><title>Japan: 122430000</title></circle>
+<circle cx="116.05042016806723" cy="401.27513337333335" r="3.5" fill="#1f6feb"><title>Democratic Republic of the Congo: 116452162</title></circle>
+<circle cx="119.32773109243698" cy="401.6704813333333" r="3.5" fill="#1f6feb"><title>Philippines: 114849400</title></circle>
+<circle cx="122.60504201680672" cy="402.45892716" r="3.5" fill="#1f6feb"><title>Ethiopia: 111652998</title></circle>
+<circle cx="125.88235294117646" cy="403.20872032" r="3.5" fill="#1f6feb"><title>Egypt: 108613296</title></circle>
+<circle cx="129.15966386554624" cy="404.766" r="3.5" fill="#1f6feb"><title>Vietnam: 102300000</title></circle>
+<circle cx="132.43697478991595" cy="408.5069466666667" r="3.5" fill="#1f6feb"><title>Iran: 87134000</title></circle>
+<circle cx="135.71428571428572" cy="408.76393189333334" r="3.5" fill="#1f6feb"><title>Turkey: 86092168</title></circle>
+<circle cx="138.99159663865547" cy="409.4529658733333" r="3.5" fill="#1f6feb"><title>Germany: 83298787</title></circle>
+<circle cx="142.2689075630252" cy="412.67148142" r="3.5" fill="#1f6feb"><title>Thailand: 70250751</title></circle>
+<circle cx="145.54621848739495" cy="412.7237503333333" r="3.5" fill="#1f6feb"><title>Tanzania: 70038850</title></circle>
+<circle cx="148.8235294117647" cy="412.8598733333333" r="3.5" fill="#1f6feb"><title>United Kingdom: 69487000</title></circle>
+<circle cx="152.10084033613447" cy="412.95977432" r="3.5" fill="#1f6feb"><title>France: 69081996</title></circle>
+<circle cx="155.37815126050418" cy="414.3311462666667" r="3.5" fill="#1f6feb"><title>South Africa: 63522380</title></circle>
+<circle cx="158.65546218487395" cy="415.45984606666667" r="3.5" fill="#1f6feb"><title>Italy: 58946570</title></circle>
+<circle cx="161.9327731092437" cy="416.6240029666667" r="3.5" fill="#1f6feb"><title>Kenya: 54227015</title></circle>
+<circle cx="165.21008403361344" cy="416.82820448666666" r="3.5" fill="#1f6feb"><title>Colombia: 53399171</title></circle>
+<circle cx="168.4873949579832" cy="416.85692931333335" r="3.5" fill="#1f6feb"><title>Sudan: 53282719</title></circle>
+<circle cx="171.76470588235293" cy="417.32741934" r="3.5" fill="#1f6feb"><title>Myanmar: 51375327</title></circle>
+<circle cx="175.0420168067227" cy="417.39822328" r="3.5" fill="#1f6feb"><title>South Korea: 51088284</title></circle>
+<circle cx="178.31932773109244" cy="417.68254164" r="3.5" fill="#1f6feb"><title>Spain: 49935642</title></circle>
+<circle cx="181.5966386554622" cy="418.308" r="3.5" fill="#1f6feb"><title>Algeria: 47400000</title></circle>
+<circle cx="184.87394957983193" cy="418.53821696" r="3.5" fill="#1f6feb"><title>Argentina: 46466688</title></circle>
+<circle cx="188.15126050420167" cy="418.62403106" r="3.5" fill="#1f6feb"><title>Iraq: 46118793</title></circle>
+<circle cx="191.42857142857144" cy="418.6766638066667" r="3.5" fill="#1f6feb"><title>Uganda: 45905417</title></circle>
+<circle cx="194.70588235294116" cy="419.18514666666664" r="3.5" fill="#1f6feb"><title>Afghanistan: 43844000</title></circle>
+<circle cx="197.98319327731093" cy="419.68972627333335" r="3.5" fill="#1f6feb"><title>Canada: 41798407</title></circle>
+<circle cx="201.26050420168067" cy="420.36832748666666" r="3.5" fill="#1f6feb"><title>Uzbekistan: 39047321</title></circle>
+<circle cx="204.53781512605042" cy="420.4346233466667" r="3.5" fill="#1f6feb"><title>Angola: 38778554</title></circle>
+<circle cx="207.81512605042016" cy="420.81050856666667" r="3.5" fill="#1f6feb"><title>Morocco: 37254695</title></circle>
+<circle cx="211.0924369747899" cy="420.82104" r="3.5" fill="#1f6feb"><title>Poland: 37212000</title></circle>
+<circle cx="214.36974789915968" cy="421.2925976" r="3.5" fill="#1f6feb"><title>Saudi Arabia: 35300280</title></circle>
+<circle cx="217.64705882352942" cy="421.37678666" r="3.5" fill="#1f6feb"><title>Mozambique: 34958973</title></circle>
+<circle cx="220.92436974789916" cy="421.51728133333336" r="3.5" fill="#1f6feb"><title>Malaysia: 34389400</title></circle>
+<circle cx="224.2016806722689" cy="421.5199038933333" r="3.5" fill="#1f6feb"><title>Ghana: 34378768</title></circle>
+<circle cx="227.47899159663865" cy="421.5744261066667" r="3.5" fill="#1f6feb"><title>Peru: 34157732</title></circle>
+<circle cx="230.7563025210084" cy="421.78770175333335" r="3.5" fill="#1f6feb"><title>Ivory Coast: 33293101</title></circle>
+<circle cx="234.03361344537817" cy="421.93782259333335" r="3.5" fill="#1f6feb"><title>Yemen: 32684503</title></circle>
+<circle cx="237.3109243697479" cy="421.94411900666665" r="3.5" fill="#1f6feb"><title>Madagascar: 32658977</title></circle>
+<circle cx="240.58823529411765" cy="422.59160346666664" r="3.5" fill="#1f6feb"><title>Nepal: 30034040</title></circle>
+<circle cx="243.8655462184874" cy="422.73755934" r="3.5" fill="#1f6feb"><title>Cameroon: 29442327</title></circle>
+<circle cx="247.14285714285714" cy="422.93701795333334" r="3.5" fill="#1f6feb"><title>Venezuela: 28633711</title></circle>
+<circle cx="250.42016806722688" cy="422.97" r="3.5" fill="#1f6feb"><title>Ukraine: 28500000</title></circle>
+<circle cx="253.69747899159663" cy="423.112783" r="3.5" fill="#1f6feb"><title>Australia: 27921150</title></circle>
+<circle cx="256.9747899159664" cy="423.211055" r="3.5" fill="#1f6feb"><title>Niger: 27522750</title></circle>
+<circle cx="260.25210084033614" cy="423.47011740666665" r="3.5" fill="#1f6feb"><title>Syria: 26472497</title></circle>
+<circle cx="263.52941176470586" cy="423.599" r="3.5" fill="#1f6feb"><title>North Korea: 25950000</title></circle>
+<circle cx="266.8067226890756" cy="423.89824909333333" r="3.5" fill="#1f6feb"><title>Burkina Faso: 24736828</title></circle>
+<circle cx="270.0840336134454" cy="424.0975133333333" r="3.5" fill="#1f6feb"><title>Mali: 23929000</title></circle>
+<circle cx="273.3613445378151" cy="424.27634666666665" r="3.5" fill="#1f6feb"><title>Taiwan: 23204000</title></circle>
+<circle cx="276.6386554621849" cy="424.32587388" r="3.5" fill="#1f6feb"><title>Zambia: 23003214</title></circle>
+<circle cx="279.9159663865546" cy="424.6280933333333" r="3.5" fill="#1f6feb"><title>Sri Lanka: 21778000</title></circle>
+<circle cx="283.1932773109244" cy="424.77026336666665" r="3.5" fill="#1f6feb"><title>Malawi: 21201635</title></circle>
+<circle cx="286.47058823529414" cy="424.91039618" r="3.5" fill="#1f6feb"><title>Kazakhstan: 20633529</title></circle>
+<circle cx="289.74789915966386" cy="424.99120960666664" r="3.5" fill="#1f6feb"><title>Somalia: 20305907</title></circle>
+<circle cx="293.0252100840336" cy="425.02943282666666" r="3.5" fill="#1f6feb"><title>Chile: 20150948</title></circle>
+<circle cx="296.30252100840335" cy="425.05887150666666" r="3.5" fill="#1f6feb"><title>Chad: 20031602</title></circle>
+<circle cx="299.5798319327731" cy="425.17148495333333" r="3.5" fill="#1f6feb"><title>Senegal: 19575061</title></circle>
+<circle cx="302.8571428571429" cy="425.30314057333334" r="3.5" fill="#1f6feb"><title>Romania: 19041322</title></circle>
+<circle cx="306.1344537815126" cy="425.4829479933333" r="3.5" fill="#1f6feb"><title>Guatemala: 18312373</title></circle>
+<circle cx="309.4117647058823" cy="425.49985872" r="3.5" fill="#1f6feb"><title>Ecuador: 18243816</title></circle>
+<circle cx="312.6890756302521" cy="425.51246906" r="3.5" fill="#1f6feb"><title>Netherlands: 18192693</title></circle>
+<circle cx="315.96638655462186" cy="425.6053513933333" r="3.5" fill="#1f6feb"><title>Cambodia: 17816143</title></circle>
+<circle cx="319.24369747899163" cy="425.67811214" r="3.5" fill="#1f6feb"><title>Guinea: 17521167</title></circle>
+<circle cx="322.52100840336135" cy="426.0099283866667" r="3.5" fill="#1f6feb"><title>Zimbabwe: 16175966</title></circle>
+<circle cx="325.79831932773106" cy="426.1058984933333" r="3.5" fill="#1f6feb"><title>South Sudan: 15786898</title></circle>
+<circle cx="329.07563025210084" cy="426.44352423333333" r="3.5" fill="#1f6feb"><title>Rwanda: 14418145</title></circle>
+<circle cx="332.3529411764706" cy="426.65717530666666" r="3.5" fill="#1f6feb"><title>Benin: 13551992</title></circle>
+<circle cx="335.6302521008403" cy="426.9579122933333" r="3.5" fill="#1f6feb"><title>Burundi: 12332788</title></circle>
+<circle cx="338.9075630252101" cy="427.02422492666665" r="3.5" fill="#1f6feb"><title>United Arab Emirates: 12063953</title></circle>
+<circle cx="342.1848739495798" cy="427.0417653933333" r="3.5" fill="#1f6feb"><title>Tunisia: 11992843</title></circle>
+<circle cx="345.4621848739496" cy="427.05063922666665" r="3.5" fill="#1f6feb"><title>Belgium: 11956868</title></circle>
+<circle cx="348.73949579831935" cy="427.05554" r="3.5" fill="#1f6feb"><title>Jordan: 11937000</title></circle>
+<circle cx="352.01680672268907" cy="427.0727987733333" r="3.5" fill="#1f6feb"><title>Haiti: 11867032</title></circle>
+<circle cx="355.29411764705884" cy="427.18207235333335" r="3.5" fill="#1f6feb"><title>Portugal: 11424031</title></circle>
+<circle cx="358.57142857142856" cy="427.19655119333333" r="3.5" fill="#1f6feb"><title>Bolivia: 11365333</title></circle>
+<circle cx="361.8487394957983" cy="427.3104317666667" r="3.5" fill="#1f6feb"><title>Czech Republic: 10903655</title></circle>
+<circle cx="365.12605042016804" cy="427.3430290133333" r="3.5" fill="#1f6feb"><title>Dominican Republic: 10771504</title></circle>
+<circle cx="368.4033613445378" cy="427.35548666666665" r="3.5" fill="#1f6feb"><title>Tajikistan: 10721000</title></circle>
+<circle cx="371.6806722689076" cy="427.3796234933333" r="3.5" fill="#1f6feb"><title>Sweden: 10623148</title></circle>
+<circle cx="374.9579831932773" cy="427.4414907" r="3.5" fill="#1f6feb"><title>Greece: 10372335</title></circle>
+<circle cx="378.2352941176471" cy="427.4567926666667" r="3.5" fill="#1f6feb"><title>Israel: 10310300</title></circle>
+<circle cx="381.5126050420168" cy="427.46588233333335" r="3.5" fill="#1f6feb"><title>Azerbaijan: 10273450</title></circle>
+<circle cx="384.78991596638656" cy="427.4872712933333" r="3.5" fill="#1f6feb"><title>Honduras: 10186738</title></circle>
+<circle cx="388.06722689075633" cy="427.48761046" r="3.5" fill="#1f6feb"><title>Papua New Guinea: 10185363</title></circle>
+<circle cx="391.34453781512605" cy="427.65952109333335" r="3.5" fill="#1f6feb"><title>Hungary: 9488428</title></circle>
+<circle cx="394.6218487394958" cy="427.6728003933333" r="3.5" fill="#1f6feb"><title>Cuba: 9434593</title></circle>
+<circle cx="397.89915966386553" cy="427.71322733333335" r="3.5" fill="#1f6feb"><title>Sierra Leone: 9270700</title></circle>
+<circle cx="401.1764705882353" cy="427.7235639" r="3.5" fill="#1f6feb"><title>Austria: 9228795</title></circle>
+<circle cx="404.453781512605" cy="427.73658888666665" r="3.5" fill="#1f6feb"><title>Switzerland: 9175991</title></circle>
+<circle cx="407.7310924369748" cy="427.76616693333335" r="3.5" fill="#1f6feb"><title>Belarus: 9056080</title></circle>
+<circle cx="411.00840336134456" cy="428.00311049333334" r="3.5" fill="#1f6feb"><title>Togo: 8095498</title></circle>
+<circle cx="414.2857142857143" cy="428.08956666666666" r="3.5" fill="#1f6feb"><title>Laos: 7745000</title></circle>
+<circle cx="417.56302521008405" cy="428.14016984" r="3.5" fill="#1f6feb"><title>Libya: 7539852</title></circle>
+<circle cx="420.84033613445376" cy="428.145486" r="3.5" fill="#1f6feb"><title>Hong Kong (China): 7518300</title></circle>
+<circle cx="424.11764705882354" cy="428.173606" r="3.5" fill="#1f6feb"><title>Kyrgyzstan: 7404300</title></circle>
+<circle cx="427.39495798319325" cy="428.2590658866667" r="3.5" fill="#1f6feb"><title>Turkmenistan: 7057841</title></circle>
+<circle cx="430.672268907563" cy="428.30422882666664" r="3.5" fill="#1f6feb"><title>Nicaragua: 6874748</title></circle>
+<circle cx="433.9495798319328" cy="428.3887686466667" r="3.5" fill="#1f6feb"><title>Serbia: 6532019</title></circle>
+<circle cx="437.2268907563025" cy="428.40399094" r="3.5" fill="#1f6feb"><title>Central African Republic: 6470307</title></circle>
+<circle cx="440.5042016806723" cy="428.41560894" r="3.5" fill="#1f6feb"><title>Bulgaria: 6423207</title></circle>
+<circle cx="443.781512605042" cy="428.46857" r="3.5" fill="#1f6feb"><title>Singapore: 6208500</title></circle>
+<circle cx="447.05882352941177" cy="428.4849289333333" r="3.5" fill="#1f6feb"><title>Republic of the Congo: 6142180</title></circle>
+<circle cx="450.33613445378154" cy="428.49295448" r="3.5" fill="#1f6feb"><title>Paraguay: 6109644</title></circle>
+<circle cx="453.61344537815125" cy="428.5084042" r="3.5" fill="#1f6feb"><title>Denmark: 6047010</title></circle>
+<circle cx="456.890756302521" cy="428.51260592" r="3.5" fill="#1f6feb"><title>El Salvador: 6029976</title></circle>
+<circle cx="460.16806722689074" cy="428.54529147333335" r="3.5" fill="#1f6feb"><title>Lebanon: 5897467</title></circle>
+<circle cx="463.4453781512605" cy="428.60287753333336" r="3.5" fill="#1f6feb"><title>Finland: 5664010</title></circle>
+<circle cx="466.7226890756302" cy="428.60717249333334" r="3.5" fill="#1f6feb"><title>Norway: 5646598</title></circle>
+<circle cx="470" cy="428.6292496533333" r="3.5" fill="#1f6feb"><title>Palestine: 5557096</title></circle>
+<circle cx="473.2773109243698" cy="428.6370186666667" r="3.5" fill="#1f6feb"><title>Ireland: 5525600</title></circle>
+<circle cx="476.5546218487395" cy="428.65459317333335" r="3.5" fill="#1f6feb"><title>Oman: 5454352</title></circle>
+<circle cx="479.83193277310926" cy="428.66725778" r="3.5" fill="#1f6feb"><title>Slovakia: 5403009</title></circle>
+<circle cx="483.109243697479" cy="428.674808" r="3.5" fill="#1f6feb"><title>New Zealand: 5372400</title></circle>
+<circle cx="486.38655462184875" cy="428.70534015333334" r="3.5" fill="#1f6feb"><title>Liberia: 5248621</title></circle>
+<circle cx="489.66386554621846" cy="428.71306698666666" r="3.5" fill="#1f6feb"><title>Costa Rica: 5217296</title></circle>
+<circle cx="492.94117647058823" cy="428.78454210666666" r="3.5" fill="#1f6feb"><title>Mauritania: 4927532</title></circle>
+<circle cx="496.218487394958" cy="428.84278405333333" r="3.5" fill="#1f6feb"><title>Kuwait: 4691416</title></circle>
+<circle cx="499.4957983193277" cy="428.99735426666666" r="3.5" fill="#1f6feb"><title>Panama: 4064780</title></circle>
+<circle cx="502.7731092436975" cy="429.027862" r="3.5" fill="#1f6feb"><title>Georgia: 3941100</title></circle>
+<circle cx="506.0504201680672" cy="429.04416839333334" r="3.5" fill="#1f6feb"><title>Croatia: 3874993</title></circle>
+<circle cx="509.327731092437" cy="429.0916083133333" r="3.5" fill="#1f6feb"><title>Eritrea: 3682669</title></circle>
+<circle cx="512.6050420168067" cy="429.1141904" r="3.5" fill="#1f6feb"><title>Mongolia: 3591120</title></circle>
+<circle cx="515.8823529411765" cy="429.14145175333334" r="3.5" fill="#1f6feb"><title>Uruguay: 3480601</title></circle>
+<circle cx="519.1596638655462" cy="429.16084" r="3.5" fill="#1f6feb"><title>Bosnia and Herzegovina: 3402000</title></circle>
+<circle cx="522.4369747899159" cy="429.16858262" r="3.5" fill="#1f6feb"><title>Qatar: 3370611</title></circle>
+<circle cx="525.7142857142858" cy="429.21440736666665" r="3.5" fill="#1f6feb"><title>Puerto Rico (US): 3184835</title></circle>
+<circle cx="528.9915966386554" cy="429.23437133333334" r="3.5" fill="#1f6feb"><title>Armenia: 3103900</title></circle>
+<circle cx="532.2689075630252" cy="429.25447442" r="3.5" fill="#1f6feb"><title>Namibia: 3022401</title></circle>
+<circle cx="535.546218487395" cy="429.2869177466667" r="3.5" fill="#1f6feb"><title>Lithuania: 2890874</title></circle>
+<circle cx="538.8235294117646" cy="429.31561396" r="3.5" fill="#1f6feb"><title>Jamaica: 2774538</title></circle>
+<circle cx="542.1008403361345" cy="429.37947719333334" r="3.5" fill="#1f6feb"><title>Botswana: 2515633</title></circle>
+<circle cx="545.3781512605042" cy="429.39090698666666" r="3.5" fill="#1f6feb"><title>Gabon: 2469296</title></circle>
+<circle cx="548.655462184874" cy="429.40239770666665" r="3.5" fill="#1f6feb"><title>Gambia: 2422712</title></circle>
+<circle cx="551.9327731092437" cy="429.41648533333336" r="3.5" fill="#1f6feb"><title>Moldova: 2365600</title></circle>
+<circle cx="555.2100840336134" cy="429.4238039333333" r="3.5" fill="#1f6feb"><title>Albania: 2335930</title></circle>
+<circle cx="558.4873949579833" cy="429.47244142" r="3.5" fill="#1f6feb"><title>Slovenia: 2138751</title></circle>
+<circle cx="561.7647058823529" cy="429.4779480066667" r="3.5" fill="#1f6feb"><title>Lesotho: 2116427</title></circle>
+<circle cx="565.0420168067227" cy="429.53373784" r="3.5" fill="#1f6feb"><title>Guinea-Bissau: 1890252</title></circle>
+<circle cx="568.3193277310925" cy="429.54894533333334" r="3.5" fill="#1f6feb"><title>Latvia: 1828600</title></circle>
+<circle cx="571.5966386554621" cy="429.55129508" r="3.5" fill="#1f6feb"><title>North Macedonia: 1819074</title></circle>
+<circle cx="574.873949579832" cy="429.57396942" r="3.5" fill="#1f6feb"><title>Equatorial Guinea: 1727151</title></circle>
+<circle cx="578.1512605042017" cy="429.6045292" r="3.5" fill="#1f6feb"><title>Bahrain: 1603260</title></circle>
+<circle cx="581.4285714285714" cy="429.6096939066667" r="3.5" fill="#1f6feb"><title>Kosovo: 1582322</title></circle>
+<circle cx="584.7058823529412" cy="429.6523351733333" r="3.5" fill="#1f6feb"><title>Timor-Leste: 1409452</title></circle>
+<circle cx="587.9831932773109" cy="429.66261821333336" r="3.5" fill="#1f6feb"><title>Trinidad and Tobago: 1367764</title></circle>
+<circle cx="591.2605042016806" cy="429.66434956666666" r="3.5" fill="#1f6feb"><title>Estonia: 1360745</title></circle>
+<circle cx="594.5378151260504" cy="429.69405538666666" r="3.5" fill="#1f6feb"><title>Mauritius: 1240316</title></circle>
+<circle cx="597.8151260504202" cy="429.69523124666665" r="3.5" fill="#1f6feb"><title>Eswatini: 1235549</title></circle>
+<circle cx="601.09243697479" cy="429.73685378" r="3.5" fill="#1f6feb"><title>Djibouti: 1066809</title></circle>
+<circle cx="604.3697478991596" cy="429.754172" r="3.5" fill="#1f6feb"><title>Cyprus: 996600</title></circle>
+<circle cx="607.6470588235294" cy="429.76417581333334" r="3.5" fill="#1f6feb"><title>Guyana: 956044</title></circle>
+<circle cx="610.9243697478992" cy="429.76705096" r="3.5" fill="#1f6feb"><title>Comoros: 944388</title></circle>
+<circle cx="614.2016806722689" cy="429.77735299333335" r="3.5" fill="#1f6feb"><title>Fiji: 902623</title></circle>
+<circle cx="617.4789915966387" cy="429.80495622666666" r="3.5" fill="#1f6feb"><title>Bhutan: 790718</title></circle>
+<circle cx="620.7563025210084" cy="429.8149198333333" r="3.5" fill="#1f6feb"><title>Solomon Islands: 750325</title></circle>
+<circle cx="624.0336134453781" cy="429.82956344666667" r="3.5" fill="#1f6feb"><title>Luxembourg: 690959</title></circle>
+<circle cx="627.3109243697479" cy="429.8302933333333" r="3.5" fill="#1f6feb"><title>Macau (China): 688000</title></circle>
+<circle cx="630.5882352941177" cy="429.84635084" r="3.5" fill="#1f6feb"><title>Montenegro: 622902</title></circle>
+<circle cx="633.8655462184873" cy="429.84793" r="3.5" fill="#1f6feb"><title>Suriname: 616500</title></circle>
+<circle cx="637.1428571428571" cy="429.84933279333336" r="3.5" fill="#1f6feb"><title>Western Sahara (disputed): 610813</title></circle>
+<circle cx="640.4201680672269" cy="429.8548973466667" r="3.5" fill="#1f6feb"><title>Malta: 588254</title></circle>
+<circle cx="643.6974789915967" cy="429.87293410666666" r="3.5" fill="#1f6feb"><title>Maldives: 515132</title></circle>
+<circle cx="646.9747899159664" cy="429.87882919333333" r="3.5" fill="#1f6feb"><title>Cape Verde: 491233</title></circle>
+<circle cx="650.2521008403361" cy="429.88253388" r="3.5" fill="#1f6feb"><title>Northern Cyprus: 476214</title></circle>
+<circle cx="653.5294117647059" cy="429.8868786666667" r="3.5" fill="#1f6feb"><title>Brunei: 458600</title></circle>
+<circle cx="656.8067226890756" cy="429.89665110666664" r="3.5" fill="#1f6feb"><title>Belize: 418982</title></circle>
+<circle cx="660.0840336134454" cy="429.9017859666667" r="3.5" fill="#1f6feb"><title>Bahamas: 398165</title></circle>
+<circle cx="663.3613445378152" cy="429.9018982" r="3.5" fill="#1f6feb"><title>Iceland: 397710</title></circle>
+<circle cx="666.6386554621848" cy="429.90928192" r="3.5" fill="#1f6feb"><title>Transnistria: 367776</title></circle>
+<circle cx="669.9159663865546" cy="429.9153144" r="3.5" fill="#1f6feb"><title>Vanuatu: 343320</title></circle>
+<circle cx="673.1932773109244" cy="429.9310566666667" r="3.5" fill="#1f6feb"><title>French Polynesia (France): 279500</title></circle>
+<circle cx="676.4705882352941" cy="429.9347329866667" r="3.5" fill="#1f6feb"><title>New Caledonia (France): 264596</title></circle>
+<circle cx="679.7478991596639" cy="429.93544930666667" r="3.5" fill="#1f6feb"><title>Barbados: 261692</title></circle>
+<circle cx="683.0252100840336" cy="429.93975512" r="3.5" fill="#1f6feb"><title>Abkhazia: 244236</title></circle>
+<circle cx="686.3025210084033" cy="429.94829694" r="3.5" fill="#1f6feb"><title>São Tomé and Príncipe: 209607</title></circle>
+<circle cx="689.5798319327731" cy="429.94929594" r="3.5" fill="#1f6feb"><title>Samoa: 205557</title></circle>
+<circle cx="692.8571428571429" cy="429.95458866666667" r="3.5" fill="#1f6feb"><title>Saint Lucia: 184100</title></circle>
+<circle cx="696.1344537815127" cy="429.9610251866667" r="3.5" fill="#1f6feb"><title>Curaçao (Netherlands): 158006</title></circle>
+<circle cx="699.4117647058823" cy="429.9620537866667" r="3.5" fill="#1f6feb"><title>Guam (US): 153836</title></circle>
+<circle cx="702.6890756302521" cy="429.96952063333333" r="3.5" fill="#1f6feb"><title>Seychelles: 123565</title></circle>
+<circle cx="705.9663865546219" cy="429.97021746666667" r="3.5" fill="#1f6feb"><title>Kiribati: 120740</title></circle>
+<circle cx="709.2436974789916" cy="429.9727125" r="3.5" fill="#1f6feb"><title>Aruba (Netherlands): 110625</title></circle>
+<circle cx="712.5210084033613" cy="429.97304032" r="3.5" fill="#1f6feb"><title>Saint Vincent and the Grenadines: 109296</title></circle>
+<circle cx="715.7983193277311" cy="429.9731081533333" r="3.5" fill="#1f6feb"><title>Grenada: 109021</title></circle>
+<circle cx="719.0756302521008" cy="429.9737633" r="3.5" fill="#1f6feb"><title>Antigua and Barbuda: 106365</title></circle>
+<circle cx="722.3529411764706" cy="429.97421346666664" r="3.5" fill="#1f6feb"><title>Jersey (UK): 104540</title></circle>
+<circle cx="725.6302521008404" cy="429.97528918" r="3.5" fill="#1f6feb"><title>Tonga: 100179</title></circle>
+<circle cx="728.90756302521" cy="429.97765767333334" r="3.5" fill="#1f6feb"><title>Cayman Islands (UK): 90577</title></circle>
+<circle cx="732.1848739495798" cy="429.97773315333336" r="3.5" fill="#1f6feb"><title>Andorra: 90271</title></circle>
+<circle cx="735.4621848739496" cy="429.9785039866667" r="3.5" fill="#1f6feb"><title>U.S. Virgin Islands (US): 87146</title></circle>
+<circle cx="738.7394957983194" cy="429.9790395" r="3.5" fill="#1f6feb"><title>Isle of Man (UK): 84975</title></circle>
+<circle cx="742.0168067226891" cy="429.9812984733333" r="3.5" fill="#1f6feb"><title>Micronesia: 75817</title></circle>
+<circle cx="745.2941176470588" cy="429.98387046666664" r="3.5" fill="#1f6feb"><title>Dominica: 65390</title></circle>
+<circle cx="748.5714285714286" cy="429.98402068666667" r="3.5" fill="#1f6feb"><title>Guernsey (UK): 64781</title></circle>
+<circle cx="751.8487394957983" cy="429.9841997666667" r="3.5" fill="#1f6feb"><title>Bermuda (UK): 64055</title></circle>
+<circle cx="755.1260504201681" cy="429.9859535666667" r="3.5" fill="#1f6feb"><title>Greenland (Denmark): 56945</title></circle>
+<circle cx="758.4033613445379" cy="429.9860584" r="3.5" fill="#1f6feb"><title>South Ossetia: 56520</title></circle>
+<circle cx="761.6806722689075" cy="429.9862813866667" r="3.5" fill="#1f6feb"><title>Faroe Islands (Denmark): 55616</title></circle>
+<circle cx="764.9579831932773" cy="429.98709958" r="3.5" fill="#1f6feb"><title>Turks and Caicos Islands (UK): 52299</title></circle>
+<circle cx="768.2352941176471" cy="429.98734106666666" r="3.5" fill="#1f6feb"><title>Saint Kitts and Nevis: 51320</title></circle>
+<circle cx="771.5126050420168" cy="429.9877382" r="3.5" fill="#1f6feb"><title>American Samoa (US): 49710</title></circle>
+<circle cx="774.7899159663865" cy="429.98832551333334" r="3.5" fill="#1f6feb"><title>Northern Mariana Islands (US): 47329</title></circle>
+<circle cx="778.0672268907563" cy="429.9895292466667" r="3.5" fill="#1f6feb"><title>Sint Maarten (Netherlands): 42449</title></circle>
+<circle cx="781.344537815126" cy="429.9895368933333" r="3.5" fill="#1f6feb"><title>Marshall Islands: 42418</title></circle>
+<circle cx="784.6218487394958" cy="429.9898304266667" r="3.5" fill="#1f6feb"><title>Liechtenstein: 41228</title></circle>
+<circle cx="787.8991596638656" cy="429.99026382" r="3.5" fill="#1f6feb"><title>British Virgin Islands (UK): 39471</title></circle>
+<circle cx="791.1764705882352" cy="429.9904152733333" r="3.5" fill="#1f6feb"><title>Monaco: 38857</title></circle>
+<circle cx="794.453781512605" cy="429.99057832" r="3.5" fill="#1f6feb"><title>Gibraltar (UK): 38196</title></circle>
+<circle cx="797.7310924369748" cy="429.99157608666667" r="3.5" fill="#1f6feb"><title>San Marino: 34151</title></circle>
+<circle cx="801.0084033613446" cy="429.99223098666664" r="3.5" fill="#1f6feb"><title>Saint Martin (France): 31496</title></circle>
+<circle cx="804.2857142857143" cy="429.9958725266667" r="3.5" fill="#1f6feb"><title>Palau: 16733</title></circle>
+<circle cx="807.563025210084" cy="429.9960508666667" r="3.5" fill="#1f6feb"><title>Anguilla (UK): 16010</title></circle>
+<circle cx="810.8403361344538" cy="429.99629013333333" r="3.5" fill="#1f6feb"><title>Cook Islands: 15040</title></circle>
+<circle cx="814.1176470588235" cy="429.99711893333335" r="3.5" fill="#1f6feb"><title>Nauru: 11680</title></circle>
+<circle cx="817.3949579831933" cy="429.9971337333333" r="3.5" fill="#1f6feb"><title>Wallis and Futuna (France): 11620</title></circle>
+<circle cx="820.6722689075631" cy="429.9973747266667" r="3.5" fill="#1f6feb"><title>Tuvalu: 10643</title></circle>
+<circle cx="823.9495798319327" cy="429.9973947066667" r="3.5" fill="#1f6feb"><title>Saint Barthélemy (France): 10562</title></circle>
+<circle cx="827.2268907563025" cy="429.9985646466667" r="3.5" fill="#1f6feb"><title>Saint Pierre and Miquelon (France): 5819</title></circle>
+<circle cx="830.5042016806723" cy="429.99860608666665" r="3.5" fill="#1f6feb"><title>Saint Helena, Ascension and Tristan da Cunha (UK): 5651</title></circle>
+<circle cx="833.781512605042" cy="429.99891812" r="3.5" fill="#1f6feb"><title>Montserrat (UK): 4386</title></circle>
+<circle cx="837.0588235294117" cy="429.99909670666665" r="3.5" fill="#1f6feb"><title>Falkland Islands (UK): 3662</title></circle>
+<circle cx="840.3361344537815" cy="429.9993566933333" r="3.5" fill="#1f6feb"><title>Tokelau (New Zealand): 2608</title></circle>
+<circle cx="843.6134453781513" cy="429.99946029333336" r="3.5" fill="#1f6feb"><title>Norfolk Island (Australia): 2188</title></circle>
+<circle cx="846.890756302521" cy="429.99958264" r="3.5" fill="#1f6feb"><title>Christmas Island (Australia): 1692</title></circle>
+<circle cx="850.1680672268908" cy="429.9995853533333" r="3.5" fill="#1f6feb"><title>Niue: 1681</title></circle>
+<circle cx="853.4453781512605" cy="429.99978244" r="3.5" fill="#1f6feb"><title>Vatican City: 882</title></circle>
+<circle cx="856.7226890756302" cy="429.9998537266667" r="3.5" fill="#1f6feb"><title>Cocos (Keeling) Islands (Australia): 593</title></circle>
+<circle cx="860" cy="429.9999913666667" r="3.5" fill="#1f6feb"><title>Pitcairn Islands (UK): 35</title></circle>
+</svg>

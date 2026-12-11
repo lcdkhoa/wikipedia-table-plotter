@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wikipedia table plotter</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Wikipedia table plotter</h1>
+      <p class="lead">
+        Paste the address of a Wikipedia article. The page lists the article's
+        tables; choose one to draw a chart of its numbers.
+      </p>
+
+      <form id="find-form" action="/api/tables" method="get">
+        <label for="url">Wikipedia article address</label>
+        <div class="input-row">
+          <input
+            id="url"
+            name="url"
+            type="url"
+            required
+            autocomplete="url"
+            autocorrect="off"
+            autocapitalize="none"
+            spellcheck="false"
+            enterkeyhint="go"
+            aria-describedby="url-hint url-error"
+          />
+          <button type="submit" id="find">Find tables</button>
+        </div>
+        <p id="url-hint" class="hint">
+          For example:
+          https://en.wikipedia.org/wiki/Women%27s_high_jump_world_record_progression
+        </p>
+        <p id="url-error" class="error" role="alert" hidden></p>
+      </form>
+
+      <p id="status" class="status" role="status"></p>
+
+      <section id="tables-section" aria-labelledby="tables-heading" hidden>
+        <h2 id="tables-heading">Tables in <span id="page-title"></span></h2>
+        <ul id="tables" class="tables"></ul>
+      </section>
+
+      <section id="chart-section" aria-labelledby="chart-heading" hidden>
+        <h2 id="chart-heading"></h2>
+        <div class="columns" role="group" aria-labelledby="columns-label">
+          <span id="columns-label" class="columns-label">Column to draw:</span>
+          <div id="columns" class="chips"></div>
+        </div>
+        <figure class="chart">
+          <div id="chart"></div>
+        </figure>
+        <button type="button" id="download">Download SVG</button>
+      </section>
+    </main>
+  </body>
+</html>
