@@ -21,6 +21,11 @@ export function parseWikipediaUrl(input: string): URL {
   if (!url.pathname.startsWith('/wiki/') || url.pathname.length <= '/wiki/'.length) {
     throw new UserError(`Not a Wikipedia article URL (expected /wiki/<Title>): "${input}"`);
   }
+  // "?action=edit", "?action=history" and "?diff=" show an editor or a list of changes, not the article.
+  const action = url.searchParams.get('action');
+  if ((action !== null && action !== 'view') || url.searchParams.has('diff')) {
+    throw new UserError(`Not a Wikipedia article URL (edit, history or diff page): "${input}"`);
+  }
   return url;
 }
 

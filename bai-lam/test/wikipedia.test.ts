@@ -8,6 +8,7 @@ describe('parseWikipediaUrl', () => {
     'https://en.wikipedia.org/wiki/Women%27s_high_jump_world_record_progression',
     'https://en.m.wikipedia.org/wiki/Tokyo',
     'http://de.wikipedia.org/wiki/Berlin#Bev%C3%B6lkerung',
+    'https://en.wikipedia.org/wiki/Tokyo?action=view',
   ];
   for (const url of valid) {
     it(`accepts ${url}`, () => assert.ok(parseWikipediaUrl(url)));
@@ -20,6 +21,9 @@ describe('parseWikipediaUrl', () => {
     'https://wikipedia.org.evil.com/wiki/X',
     'https://en.wikipedia.org/w/index.php?title=X',
     'https://en.wikipedia.org/wiki/',
+    'https://en.wikipedia.org/wiki/Tokyo?action=edit',
+    'https://en.wikipedia.org/wiki/Tokyo?action=history',
+    'https://en.wikipedia.org/wiki/Tokyo?diff=123&oldid=122',
   ];
   for (const url of invalid) {
     it(`rejects ${url}`, () => assert.throws(() => parseWikipediaUrl(url), UserError));
