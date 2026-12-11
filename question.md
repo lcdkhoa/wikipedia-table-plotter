@@ -56,14 +56,22 @@ Each question lists what the current solution does until it is answered (details
 
 12. Are there size, colour or branding requirements for the image?
 
+    Now: a fixed 900 × 540 image, white background, one blue line, Arial; no branding.
+
 ## Output & errors
 
-13. Is SVG acceptable, or is a raster format (PNG/JPEG) required? PNG would justify adding a library (or a headless browser), which I avoided under the "no external libraries" constraint.
+13. Is SVG acceptable, or is a raster format (PNG/JPEG) required? PNG would justify adding a library (or a headless browser), which I chose to avoid: I kept the solution free of external libraries.
+
+    Now: SVG only.
 
 14. Where should the file go, and what if it already exists?
 
     Now: the chart is shown on the page; *Download SVG* saves it where the browser saves downloads, named after the article and the table.
 
-15. What should happen when nothing can be plotted: a one-line message on the page (now), or an image saying "no data"?
+15. What should happen when nothing can be plotted: a one-line message on the page, or an image saying "no data"?
+
+    Now: a one-line message on the page; a table without a numeric column is listed greyed out, with the reason.
 
 16. Expected volume: one page at a time, or batches of URLs? That decides whether we need retries, rate limiting and caching (Wikipedia limits automated traffic).
+
+    Now: one article per *Find tables*, downloaded once, 15-second timeout; no retries, no rate limiting, no caching.

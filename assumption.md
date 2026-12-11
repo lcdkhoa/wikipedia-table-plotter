@@ -8,7 +8,7 @@ The challenge leaves several details open. These are the decisions I made, each 
 
 - The program is a **local web page**. The user opens it in a browser, pastes **one URL** into a single input box and presses *Find tables*. Someone who just wants a chart should not need a terminal; one box and one button is all the input the task needs.
 - Only **Wikipedia article URLs** are accepted: `http(s)://<lang>.wikipedia.org/wiki/<Title>` (any language, mobile `.m.` included). The task says "a Wikipedia page"; other sites have no common table markup, so rejecting them early gives a clear error instead of a wrong chart.
-- `/w/index.php?title=…`, edit, history and diff URLs are rejected as "not an article URL".
+- `/w/index.php?title=…` URLs and edit, history and diff pages (`?action=edit`, `?action=history`, `?diff=…`) are rejected as "not an article URL": they show an editor or a list of changes, not the article's tables.
 - The page is downloaded by the program's local server, not by the browser, once per *Find tables*, with a 15-second timeout and an identifying `User-Agent` (Wikipedia's policy for automated clients). No retries, no caching. A browser page may not read HTML from another site (wikipedia.org sends no CORS header for article pages), and keeping the download and parsing in Node keeps every rule in one place, covered by the same tests.
 - Problems the user can fix (bad URL, page not found, no table) are shown as **one readable line under the input box**; the page stays usable for the next URL.
 
@@ -78,7 +78,7 @@ Wikipedia writes no attribute that says "this column is a rank" or "this column 
 
 ## 5. Output
 
-- The image format is **SVG**. It is a standard image format that every browser opens, and it can be written as plain text, so no graphics library is needed (the brief was no external libraries). PNG would need a rasteriser and a PNG encoder.
+- The image format is **SVG**. It is a standard image format that every browser opens, and it can be written as plain text, so no graphics library is needed (I chose not to use external libraries, although the challenge allows them). PNG would need a rasteriser and a PNG encoder.
 - The chart is shown **on the page, under the table list**, and a *Download SVG* button saves it as an image file named after the article and the table (for example `Women's high jump world record progression - Outdoor.svg`). The task's output is an image file; the button gives exactly that, while the user can first check the chart.
 
 ## 6. Technology
@@ -87,4 +87,4 @@ Wikipedia writes no attribute that says "this column is a rank" or "this column 
 - `npm start` starts a small server and the user opens `http://127.0.0.1:3000` in a browser (another port with `PORT=3001 npm start`). The server only listens on this computer (`127.0.0.1`) and only downloads `*.wikipedia.org` pages. It is a tool for one person on their own machine, not a public web service; a server that fetches any URL it is given could be abused to reach other machines.
 - The page itself is **one HTML file with a little plain JavaScript**: no framework, no build step. It asks the server for the list of tables, then for the SVG of the chosen table, and puts the SVG into the page.
 - HTML is read with regular expressions instead of a DOM parser. This is acceptable only because Wikipedia serves well-formed, generated HTML; it is not a general HTML parser.
-- There is no command-line interface any more: a browser page is the only way in.
+- There is no command-line interface: the browser page is the only way in.

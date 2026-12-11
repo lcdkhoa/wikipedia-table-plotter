@@ -55,12 +55,12 @@ Dữ liệu bảng đi kèm danh sách, nên vẽ bảng hay cột khác không 
 | --- | --- | --- |
 | `public/index.html`, `style.css` | (trang) | Một ô nhập URL có nhãn và nút *Find tables*; danh sách bảng; các nút chọn cột; biểu đồ và nút *Download SVG*. Lỗi được thông báo bằng `role="alert"`, tiến trình bằng `role="status"`. |
 | `public/app.js` | (script của trang) | Gọi hai endpoint, dựng danh sách và các nút bằng `textContent` (chữ từ Wikipedia không bao giờ được chèn dưới dạng HTML), đọc SVG bằng `DOMParser`, lưu file bằng một `Blob`. |
-| `src/server.ts` | `createServer(options)` | Server `node:http`: ba file của trang, `GET /api/tables`, `POST /api/chart`. Gửi Content-Security-Policy chặt (chỉ file của chính server được chạy). |
+| `src/server.ts` | `createServer(options)` | Server `node:http`: ba file của trang, `GET /api/tables`, `POST /api/chart`. |
 | `src/server.ts` | xử lý lỗi | `UserError` → 400 kèm thông báo một dòng cho trang; lỗi khác → 500, stack trace chỉ in ra terminal. |
 | `src/main.ts` | (điểm khởi động) | `npm start`: chỉ lắng nghe trên `127.0.0.1` (cổng 3000 hoặc `PORT`); giải thích khi cổng đang bận. |
 | `src/app.ts` | `findTables(url, download)` | URL → tải trang → mọi bảng dữ liệu kèm tên, số dòng, các cột số và cột gợi ý. |
 | `src/app.ts` | `drawChart(request)` | Kiểm tra yêu cầu từ trình duyệt, tạo dãy điểm, vẽ SVG, đề xuất tên file an toàn. |
-| `src/wikipedia.ts` | `parseWikipediaUrl(input)` | Chỉ chấp nhận `http(s)://*.wikipedia.org/wiki/<Tiêu-đề>`. Từ chối tên miền giả mạo như `wikipedia.org.evil.com`. |
+| `src/wikipedia.ts` | `parseWikipediaUrl(input)` | Chỉ chấp nhận `http(s)://*.wikipedia.org/wiki/<Tiêu-đề>`. Từ chối tên miền giả mạo như `wikipedia.org.evil.com` và các trang sửa, lịch sử, so sánh phiên bản (`?action=edit`, `?diff=`). |
 | `src/wikipedia.ts` | `titleFromUrl(url)` | Tiêu đề bài viết đã giải mã, dùng làm tiêu đề biểu đồ khi bảng không có caption. |
 | `src/wikipedia.ts` | `fetchHtml(url)` | `fetch` có sẵn, timeout 15 giây và User-Agent; chuyển lỗi mạng và lỗi HTTP thành `UserError` dễ đọc. |
 | `src/html.ts` | `extractTables(html)` | Tìm mọi `<table>` có class `wikitable`, đặt tên (caption, nếu không có thì tiêu đề mục chứa bảng, nếu vẫn không có thì "Table N") và bỏ bảng rỗng. |
@@ -117,30 +117,32 @@ Dữ liệu bảng đi kèm danh sách, nên vẽ bảng hay cột khác không 
 
 ## 6. Lựa chọn thiết kế và giới hạn
 
-- **Không có dependency**, đúng yêu cầu: dùng `fetch`, `node:http`, `node:test` có sẵn; TypeScript được Node chạy bằng type stripping (nên chỉ dùng cú pháp TS "xóa được": không `enum`, import kết thúc bằng `.ts`). Trang là HTML, CSS và JavaScript thuần: không framework, không build.
+- **Không có dependency**, do tôi tự chọn (đề bài cho phép dùng framework bất kỳ): chỉ dùng những gì Node.js có sẵn: dùng `fetch`, `node:http`, `node:test` có sẵn; TypeScript được Node chạy bằng type stripping (nên chỉ dùng cú pháp TS "xóa được": không `enum`, import kết thúc bằng `.ts`). Trang là HTML, CSS và JavaScript thuần: không framework, không build.
 - **Server tải, trình duyệt hiển thị.** Trang bài viết Wikipedia không gửi header CORS, nên trình duyệt không tự đọc được; và mọi quy tắc đọc bảng nằm ở một chỗ đã được test.
 - **Chỉ chạy trên máy.** Server lắng nghe trên `127.0.0.1` và chỉ tải `*.wikipedia.org`, nên máy khác không dùng được và không thể bị lợi dụng để truy cập trang khác.
-- **Đọc HTML bằng regex** là đánh đổi lớn nhất. Cách này chạy được vì HTML của Wikipedia được sinh tự động và đúng cấu trúc. Nếu được dùng thư viện, tôi sẽ dùng DOM parser (ví dụ `cheerio`/`linkedom`) hoặc Wikipedia REST API, và một thư viện vẽ biểu đồ để xuất PNG.
+- **Đọc HTML bằng regex** là đánh đổi lớn nhất. Cách này chạy được vì HTML của Wikipedia được sinh tự động và đúng cấu trúc. Nếu dùng thư viện, tôi sẽ dùng DOM parser (ví dụ `cheerio`/`linkedom`) hoặc Wikipedia REST API, và một thư viện vẽ biểu đồ để xuất PNG.
 - **Xuất SVG** thay vì PNG: một định dạng ảnh thật mà không cần bộ raster hóa.
 - Chưa xử lý: bảng dựng bằng `<div>` hoặc ảnh, số viết kiểu châu Âu (`1,46`) bị từ chối thay vì đọc, không quy đổi đơn vị (giá trị dùng đơn vị thứ hai bị bỏ qua), nội dung được render bằng JavaScript, thời gian dạng `2:01:39`.
 
 ## 7. Cấu trúc dự án
 
 ```text
-bai-lam/
-├─ package.json          script: start, test (không có dependency)
-├─ public/               trang web: index.html, app.js, style.css
-├─ src/
-│  ├─ main.ts            npm start: chạy server trên 127.0.0.1
-│  ├─ server.ts          route HTTP, xử lý lỗi, header bảo mật
-│  ├─ app.ts             findTables() và drawChart()
-│  ├─ wikipedia.ts       kiểm tra URL + tải trang
-│  ├─ html.ts            đọc bảng và đặt tên bảng
-│  ├─ numeric.ts         số, đơn vị, cột số / cột đếm
-│  ├─ series.ts          mô tả bảng + các điểm của một cột
-│  ├─ chart.ts           biểu đồ đường SVG
-│  └─ errors.ts          UserError
-├─ test/                 *.test.ts + fixtures/high-jump.html
-├─ output/               biểu đồ mẫu
-├─ assumption.vi.md  question.vi.md  docs.vi.md
+.
+├─ bai-lam/                 chương trình (chỉ có code)
+│  ├─ package.json          script: start, test (không có dependency)
+│  ├─ public/               trang web: index.html, app.js, style.css
+│  ├─ src/
+│  │  ├─ main.ts            npm start: chạy server trên 127.0.0.1
+│  │  ├─ server.ts          route HTTP, xử lý lỗi
+│  │  ├─ app.ts             findTables() và drawChart()
+│  │  ├─ wikipedia.ts       kiểm tra URL + tải trang
+│  │  ├─ html.ts            đọc bảng và đặt tên bảng
+│  │  ├─ numeric.ts         số, đơn vị, cột số / cột đếm
+│  │  ├─ series.ts          mô tả bảng + các điểm của một cột
+│  │  ├─ chart.ts           biểu đồ đường SVG
+│  │  └─ errors.ts          UserError
+│  └─ test/                 *.test.ts + fixtures/high-jump.html
+├─ output/                  biểu đồ mẫu
+├─ README.md  CHALLENGE.md
+└─ docs.vi.md  assumption.vi.md  question.vi.md  (+ bản tiếng Anh *.md)
 ```

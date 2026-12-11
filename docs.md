@@ -55,12 +55,12 @@ The table data travels with the list, so drawing another table or column never d
 | --- | --- | --- |
 | `public/index.html`, `style.css` | (page) | One labelled URL box and a *Find tables* button; a list of tables; column buttons; the chart and *Download SVG*. Errors are announced with `role="alert"`, progress with `role="status"`. |
 | `public/app.js` | (page script) | Calls the two endpoints, builds the list and the buttons with `textContent` (Wikipedia text is never inserted as HTML), parses the SVG with `DOMParser`, saves it with a `Blob` download. |
-| `src/server.ts` | `createServer(options)` | `node:http` server: the three page files, `GET /api/tables`, `POST /api/chart`. Sends a strict Content-Security-Policy (only its own files may run). |
+| `src/server.ts` | `createServer(options)` | `node:http` server: the three page files, `GET /api/tables`, `POST /api/chart`. |
 | `src/server.ts` | error handling | `UserError` → 400 with a one-line message for the page; anything else → 500, the stack trace goes to the terminal only. |
 | `src/main.ts` | (entry point) | `npm start`: listens on `127.0.0.1` only (port 3000 or `PORT`); explains a port already in use. |
 | `src/app.ts` | `findTables(url, download)` | URL → download → every data table with its name, size, numeric columns and suggested column. |
 | `src/app.ts` | `drawChart(request)` | Checks the request coming from the browser, builds the series, renders the SVG, proposes a safe file name. |
-| `src/wikipedia.ts` | `parseWikipediaUrl(input)` | Accepts `http(s)://*.wikipedia.org/wiki/<Title>` only. Rejects look-alikes such as `wikipedia.org.evil.com`. |
+| `src/wikipedia.ts` | `parseWikipediaUrl(input)` | Accepts `http(s)://*.wikipedia.org/wiki/<Title>` only. Rejects look-alikes such as `wikipedia.org.evil.com` and edit, history or diff pages (`?action=edit`, `?diff=`). |
 | `src/wikipedia.ts` | `titleFromUrl(url)` | Decoded article title, used as chart title when the table has no caption. |
 | `src/wikipedia.ts` | `fetchHtml(url)` | Built-in `fetch` with 15 s timeout and User-Agent; turns network and HTTP errors into readable `UserError`s. |
 | `src/html.ts` | `extractTables(html)` | Finds every `<table>` with class `wikitable`, names it (caption, else the heading of its section, else "Table N") and drops empty ones. |
@@ -117,30 +117,32 @@ The table data travels with the list, so drawing another table or column never d
 
 ## 6. Design choices and limits
 
-- **No dependencies**, as requested: built-in `fetch`, `node:http`, `node:test`; TypeScript run by Node's type stripping (so only "erasable" TS syntax is used: no `enum`, imports end in `.ts`). The page is plain HTML, CSS and JavaScript: no framework, no build.
+- **No dependencies**, my own choice (the challenge allows any framework): I kept the program to what Node.js ships with: built-in `fetch`, `node:http`, `node:test`; TypeScript run by Node's type stripping (so only "erasable" TS syntax is used: no `enum`, imports end in `.ts`). The page is plain HTML, CSS and JavaScript: no framework, no build.
 - **The server downloads, the browser shows.** Wikipedia article pages send no CORS header, so the browser could not read them itself; and all the parsing rules stay in one tested place.
 - **Local only.** The server listens on `127.0.0.1` and only fetches `*.wikipedia.org`, so it cannot be used from other machines or to reach other sites.
-- **Regex-based HTML reading** is the main trade-off. It works because Wikipedia's HTML is generated and well-formed. With libraries allowed I would use a DOM parser (e.g. `cheerio`/`linkedom`) or the Wikipedia REST API, and a chart library for PNG output.
+- **Regex-based HTML reading** is the main trade-off. It works because Wikipedia's HTML is generated and well-formed. With libraries I would use a DOM parser (e.g. `cheerio`/`linkedom`) or the Wikipedia REST API, and a chart library for PNG output.
 - **SVG output** instead of PNG: a real image format that needs no rasteriser.
 - Not handled: tables built with `<div>`s or images, numbers written the European way (`1,46`) are refused rather than read, units are not converted (values in a second unit are skipped), JavaScript-rendered content, times such as `2:01:39`.
 
 ## 7. Project layout
 
 ```text
-bai-lam/
-├─ package.json          scripts: start, test (no dependencies)
-├─ public/               the page: index.html, app.js, style.css
-├─ src/
-│  ├─ main.ts            npm start: runs the server on 127.0.0.1
-│  ├─ server.ts          HTTP routes, errors, security headers
-│  ├─ app.ts             findTables() and drawChart()
-│  ├─ wikipedia.ts       URL validation + download
-│  ├─ html.ts            table extraction and naming
-│  ├─ numeric.ts         numbers, units, numeric / counter columns
-│  ├─ series.ts          table description + points of a column
-│  ├─ chart.ts           SVG line chart
-│  └─ errors.ts          UserError
-├─ test/                 *.test.ts + fixtures/high-jump.html
-├─ output/               sample charts
-├─ assumption.md  question.md  docs.md
+.
+├─ bai-lam/                 the program (code only)
+│  ├─ package.json          scripts: start, test (no dependencies)
+│  ├─ public/               the page: index.html, app.js, style.css
+│  ├─ src/
+│  │  ├─ main.ts            npm start: runs the server on 127.0.0.1
+│  │  ├─ server.ts          HTTP routes, errors
+│  │  ├─ app.ts             findTables() and drawChart()
+│  │  ├─ wikipedia.ts       URL validation + download
+│  │  ├─ html.ts            table extraction and naming
+│  │  ├─ numeric.ts         numbers, units, numeric / counter columns
+│  │  ├─ series.ts          table description + points of a column
+│  │  ├─ chart.ts           SVG line chart
+│  │  └─ errors.ts          UserError
+│  └─ test/                 *.test.ts + fixtures/high-jump.html
+├─ output/                  sample charts
+├─ README.md  CHALLENGE.md
+└─ docs.md  assumption.md  question.md  (+ *.vi.md)
 ```

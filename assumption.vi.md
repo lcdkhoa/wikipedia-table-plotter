@@ -8,7 +8,7 @@
 
 - Chương trình là **một trang web chạy trên máy**. Người dùng mở trang trong trình duyệt, dán **một URL** vào ô nhập duy nhất và bấm *Find tables*. Người chỉ cần một biểu đồ thì không nên phải dùng terminal; một ô nhập và một nút là đủ cho đầu vào mà đề bài cần.
 - Chỉ chấp nhận **URL bài viết Wikipedia**: `http(s)://<ngôn-ngữ>.wikipedia.org/wiki/<Tiêu-đề>` (mọi ngôn ngữ, kể cả bản mobile `.m.`). Đề bài nói "một trang Wikipedia"; các trang khác không có chung cấu trúc bảng, nên từ chối sớm sẽ cho lỗi rõ ràng thay vì vẽ ra biểu đồ sai.
-- Các URL dạng `/w/index.php?title=…`, trang sửa, lịch sử, so sánh phiên bản bị từ chối với lỗi "không phải URL bài viết".
+- Các URL dạng `/w/index.php?title=…` và các trang sửa, lịch sử, so sánh phiên bản (`?action=edit`, `?action=history`, `?diff=…`) bị từ chối với lỗi "không phải URL bài viết": các trang này hiện trình soạn thảo hoặc danh sách thay đổi, không phải các bảng của bài viết.
 - Trang Wikipedia được tải bởi server cục bộ của chương trình, không phải bởi trình duyệt, mỗi lần bấm *Find tables* một lần, timeout 15 giây, kèm `User-Agent` định danh (theo chính sách của Wikipedia cho client tự động). Không thử lại, không cache. Trang web trong trình duyệt không được đọc HTML của trang khác (wikipedia.org không gửi header CORS cho trang bài viết), và để việc tải và đọc bảng ở Node thì mọi quy tắc nằm một chỗ, được cùng bộ test bảo vệ.
 - Các lỗi người dùng tự sửa được (URL sai, trang không tồn tại, không có bảng) hiện thành **một dòng dễ hiểu ngay dưới ô nhập**; trang vẫn dùng tiếp được với URL khác.
 
@@ -78,7 +78,7 @@ Wikipedia không có thuộc tính nào nói "cột này là hạng" hay "cột 
 
 ## 5. Đầu ra
 
-- Định dạng ảnh là **SVG**. Đây là định dạng ảnh chuẩn, trình duyệt nào cũng mở được, và có thể ghi ra dưới dạng văn bản thuần, nên không cần thư viện đồ họa (yêu cầu là không dùng thư viện ngoài). PNG sẽ cần bộ raster hóa và bộ mã hóa PNG.
+- Định dạng ảnh là **SVG**. Đây là định dạng ảnh chuẩn, trình duyệt nào cũng mở được, và có thể ghi ra dưới dạng văn bản thuần, nên không cần thư viện đồ họa (tôi tự chọn không dùng thư viện ngoài, dù đề bài cho phép). PNG sẽ cần bộ raster hóa và bộ mã hóa PNG.
 - Biểu đồ hiện **ngay trên trang, bên dưới danh sách bảng**, và nút *Download SVG* lưu nó thành file ảnh đặt tên theo bài viết và bảng (ví dụ `Women's high jump world record progression - Outdoor.svg`). Đầu ra của đề bài là một file ảnh; nút này cho đúng file đó, sau khi người dùng đã xem trước biểu đồ.
 
 ## 6. Công nghệ
@@ -87,4 +87,4 @@ Wikipedia không có thuộc tính nào nói "cột này là hạng" hay "cột 
 - `npm start` chạy một server nhỏ, người dùng mở `http://127.0.0.1:3000` trong trình duyệt (đổi cổng bằng `PORT=3001 npm start`). Server chỉ lắng nghe trên chính máy này (`127.0.0.1`) và chỉ tải trang `*.wikipedia.org`. Đây là công cụ cho một người trên máy của họ, không phải dịch vụ web công khai; một server tải bất kỳ URL nào được đưa vào có thể bị lợi dụng để truy cập máy khác.
 - Bản thân trang là **một file HTML với một ít JavaScript thuần**: không framework, không bước build. Trang hỏi server danh sách bảng, rồi hỏi SVG của bảng được chọn, và chèn SVG đó vào trang.
 - HTML được đọc bằng biểu thức chính quy (regex) thay vì DOM parser. Cách này chấp nhận được chỉ vì Wikipedia trả về HTML được sinh tự động và đúng cấu trúc; đây không phải parser HTML tổng quát.
-- Không còn giao diện dòng lệnh: trang web là cách dùng duy nhất.
+- Không có giao diện dòng lệnh: trang web là cách dùng duy nhất.

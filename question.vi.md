@@ -56,14 +56,22 @@ Mỗi câu hỏi ghi kèm cách lời giải hiện tại đang xử lý cho đ�
 
 12. Có yêu cầu gì về kích thước, màu sắc hoặc nhận diện thương hiệu cho ảnh không?
 
+    Hiện tại: ảnh cố định 900 × 540, nền trắng, một đường màu xanh, font Arial; không có nhận diện thương hiệu.
+
 ## Đầu ra & lỗi
 
-13. SVG có được chấp nhận không, hay bắt buộc phải là ảnh raster (PNG/JPEG)? PNG sẽ là lý do hợp lý để thêm một thư viện (hoặc headless browser), điều tôi đã tránh vì ràng buộc "không dùng thư viện ngoài".
+13. SVG có được chấp nhận không, hay bắt buộc phải là ảnh raster (PNG/JPEG)? PNG sẽ là lý do hợp lý để thêm một thư viện (hoặc headless browser), điều tôi đã chủ động tránh vì tự chọn không dùng thư viện ngoài.
+
+    Hiện tại: chỉ SVG.
 
 14. File nên được lưu ở đâu, và xử lý thế nào nếu file đã tồn tại?
 
     Hiện tại: biểu đồ hiện trên trang; nút *Download SVG* lưu file vào thư mục tải về của trình duyệt, đặt tên theo bài viết và bảng.
 
-15. Khi không có gì để vẽ thì nên làm gì: hiện một dòng thông báo trên trang (như hiện tại), hay tạo một ảnh ghi "không có dữ liệu"?
+15. Khi không có gì để vẽ thì nên làm gì: hiện một dòng thông báo trên trang, hay tạo một ảnh ghi "không có dữ liệu"?
+
+    Hiện tại: một dòng thông báo trên trang; bảng không có cột số vẫn được liệt kê nhưng bị làm mờ, kèm lý do.
 
 16. Khối lượng dự kiến: từng trang một, hay hàng loạt URL? Điều này quyết định có cần thử lại, giới hạn tốc độ và cache hay không (Wikipedia giới hạn lưu lượng tự động).
+
+    Hiện tại: mỗi lần *Find tables* tải một bài viết, chỉ một lần, timeout 15 giây; không thử lại, không giới hạn tốc độ, không cache.

@@ -129,9 +129,9 @@ npm test
 It finishes in about a second. The end of the output should look like:
 
 ```text
-ℹ tests 128
+ℹ tests 132
 ℹ suites 25
-ℹ pass 128
+ℹ pass 132
 ℹ fail 0
 ```
 
@@ -172,16 +172,15 @@ About the tests:
 
 Design decisions:
 
-- **No dependencies.** Node.js 22.18+ runs TypeScript directly and has `fetch`, an HTTP server and a
-  test runner built in, so there is nothing to install and nothing that can break during installation.
+- **No dependencies, by my own choice** (the challenge allows any framework). Node.js 22.18+ runs
+  TypeScript directly and has `fetch`, an HTTP server and a test runner built in, so there is nothing
+  to install and nothing that can break during installation.
 - **The server downloads, the browser shows.** Wikipedia article pages cannot be read by a page from
   another site (no CORS header), and keeping all the table rules in Node keeps them in one tested place.
   The article is downloaded **once** per "Find tables"; switching tables or columns does not download it again.
-- **Local and locked down.** The server only listens on `127.0.0.1`, only downloads `*.wikipedia.org`
-  pages, and tells the browser to run nothing but its own files (Content-Security-Policy).
+- **Local only.** The server only listens on `127.0.0.1` and only downloads `*.wikipedia.org` pages.
 - **SVG output.** SVG is plain text, so the chart is drawn without any graphics library, it stays
   sharp at any size, and every browser can open it.
-  everything else is a pure function that is easy to test.
 - **A wrong point is worse than a missing one.** A cell is read only when it is clearly one number
   (`17 June 1922` is **not** 17); values in another unit are left out, not mixed in.
 
@@ -238,16 +237,19 @@ All of them, with the reasons, in [assumption.md](assumption.md).
 ## Project structure
 
 ```text
-bai-lam/
-├── public/           the web page (index.html, app.js, style.css)
-├── src/              program code (see "How it works")
-├── test/             automated tests
-│   └── fixtures/     saved Wikipedia page used by the tests (no internet needed)
-├── output/           example charts
-├── package.json      project info and the `start` / `test` commands
-├── docs.md           design notes
-├── assumption.md     assumptions
-├── question.md       open questions
-├── README.md         this file
-└── *.vi.md           Vietnamese versions of the Markdown pages
+.
+├── bai-lam/              the program (code only)
+│   ├── public/           the web page (index.html, app.js, style.css)
+│   ├── src/              program code (see "How it works")
+│   ├── test/             automated tests
+│   │   └── fixtures/     saved Wikipedia page used by the tests (no internet needed)
+│   └── package.json      project info and the `start` / `test` commands
+├── output/               example charts
+├── docs/                 image used by CHALLENGE.md
+├── CHALLENGE.md          the challenge
+├── README.md             this file
+├── docs.md               design notes
+├── assumption.md         assumptions
+├── question.md           open questions
+└── *.vi.md               Vietnamese versions of docs, assumption and question
 ```
