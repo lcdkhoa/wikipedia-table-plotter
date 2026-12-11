@@ -4,7 +4,7 @@ A  **web page that runs on your own computer**. You paste the address (URL) of a
 article into one box, the page lists the article's tables, you click the one you want and a
 **line chart** of its numbers appears right below. A button saves the chart as an image file (`.svg`).
 
-It is my answer to the Detector Inspector engineering challenge (see [CHALLENGE.md](../CHALLENGE.md)).
+It is my answer to the Detector Inspector engineering challenge (see [CHALLENGE.md](./CHALLENGE.md)).
 
 Example chart, made from the *Outdoor* table of
 [Women's high jump world record progression](https://en.wikipedia.org/wiki/Women%27s_high_jump_world_record_progression):
@@ -185,8 +185,8 @@ Design decisions:
 - **A wrong point is worse than a missing one.** A cell is read only when it is clearly one number
   (`17 June 1922` is **not** 17); values in another unit are left out, not mixed in.
 
-More detail: [docs.html](docs.html) (design), [assumption.html](assumption.html) (assumptions),
-[question.html](question.html) (questions I would ask before building it for real).
+More detail: [docs.md](docs.md) (design), [assumption.md](assumption.md) (assumptions),
+[question.md](question.md) (questions I would ask before building it for real).
 
 ---
 
@@ -222,7 +222,7 @@ More detail: [docs.html](docs.html) (design), [assumption.html](assumption.html)
   rates such as unemployment are each of a different whole, growth rates can be negative). Bar, scatter and
   histogram charts also go beyond "plot the values of a numeric column".
 
-All of them, with the reasons, in [assumption.html](assumption.html).
+All of them, with the reasons, in [assumption.md](assumption.md).
 
 ---
 
@@ -245,9 +245,9 @@ bai-lam/
 │   └── fixtures/     saved Wikipedia page used by the tests (no internet needed)
 ├── output/           example charts
 ├── package.json      project info and the `start` / `test` commands
-├── docs.html         design notes
-├── assumption.html   assumptions
-├── question.html     open questions
+├── docs.md           design notes
+├── assumption.md     assumptions
+├── question.md       open questions
 ├── README.md         this file
-└── *.vi.html         Vietnamese versions of the HTML pages
+└── *.vi.md           Vietnamese versions of the Markdown pages
 ```
